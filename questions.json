@@ -1,0 +1,179 @@
+{
+  "heading": "G9NL_Subject Verb Agreement - I(MCQs)",
+  "topics": [
+    {
+      "heading": "Subject Verb Agreement - I",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which of the following sentences is incorrect?"],
+    "options": [
+      { "text": "The children run to school every morning." },
+      { "text": "The soldier marches proudly in the parade." },
+      { "text": "The birds sings beautifully at dawn." },
+      { "text": "The horses gallop across the open field." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["Fill in the blank with the correct option:<br><b>\"The director and the producer _______ responsible for the film's success.\"</b>"],
+    "options": [
+      { "text": "is" },
+      { "text": "was" },
+      { "text": "are" },
+      { "text": "has been" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which of the following sentences is correct?"],
+    "options": [
+      { "text": "Either the journalists or the editor write the headline." },
+      { "text": "Either the journalists or the editor writes the headline." },
+      { "text": "Either the journalists or the editor written the headline." },
+      { "text": "Either the journalists or the editor writing the headline." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Three of the following sentences are correct. Which one is the odd one out?"],
+    "options": [
+      { "text": "Neither the boys nor the girl was at fault." },
+      { "text": "Either the chef or the waiters serve the dish." },
+      { "text": "Neither the parents nor the child were consulted." },
+      { "text": "Either the captain or the players decide the strategy." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["The following sentence contains an error. Choose the correct replacement for the verb:<br><b>\"Everyone in the offices were asked to submit their reports by Friday.\"</b>"],
+    "options": [
+      { "text": "was" },
+      { "text": "are" },
+      { "text": "have been" },
+      { "text": "were" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which of the following sentences is incorrect?"],
+    "options": [
+      { "text": "Someone has left their umbrella at the door." },
+      { "text": "Nobody was aware of the situation." },
+      { "text": "Everybody in the two classrooms were present." },
+      { "text": "Each of the reports has been reviewed." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which of the following sentences is correct?"],
+    "options": [
+      { "text": "Few of the answers was correct." },
+      { "text": "Few of the answers were correct." },
+      { "text": "Few of the answers has been correct." },
+      { "text": "Few of the answers is correct." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["The following sentence contains an error. Choose the correct replacement for the verb:<br><b>\"Several of the windows in the building was broken during the storm.\"</b>"],
+    "options": [
+      { "text": "were" },
+      { "text": "is" },
+      { "text": "has been" },
+      { "text": "was" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["Fill in the blank with the correct option:<br><b>\"The athlete who _______ the record has trained for over a decade.\"</b>"],
+    "options": [
+      { "text": "break" },
+      { "text": "breaking" },
+      { "text": "breaks" },
+      { "text": "have broken" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Three of the following sentences are correct. Which one is the odd one out?"],
+    "options": [
+      { "text": "The nurses who work the night shift deserve recognition." },
+      { "text": "The house that stand on the hill has been abandoned." },
+      { "text": "The student who answers first gets extra marks." },
+      { "text": "The rivers that flow through the valley are ancient." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Complete the following sentence using the correct option:<br><b>Despite the approaching deadline and visible chaos in the office, the manager responded with remarkable ______, calmly assuring everyone that the situation was under control.</b>"],
+    "options": [
+      { "text": "Demesne" },
+      { "text": "Tapestry" },
+      { "text": "Insouciance" },
+      { "text": "Tortuous" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["What is the meaning of the word Demesne?"],
+    "options": [
+      { "text": "A prolonged period of physical suffering" },
+      { "text": "Land attached to a manor or owned by a ruler" },
+      { "text": "A complicated and confusing explanation" },
+      { "text": "A carefree or unconcerned manner" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Complete the following sentence using the correct option:<br><b>The hikers struggled up the ______ mountain trail, which twisted sharply around cliffs and disappeared into thick mist.</b>"],
+    "options": [
+      { "text": "Torturous" },
+      { "text": "Insouciance" },
+      { "text": "Tortuous" },
+      { "text": "Tapestry" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["What does the word Torturous most nearly mean?"],
+    "options": [
+      { "text": "Extremely painful or causing intense suffering" },
+      { "text": "Full of unexpected turns and bends" },
+      { "text": "Related to inherited land or property" },
+      { "text": "Calmly indifferent to danger" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Complete the following sentence using the correct option:<br><b>The novel weaves a rich ______ of memories, emotions, and historical events, blending personal stories with national struggles.</b>"],
+    "options": [
+      { "text": "Demesne" },
+      { "text": "Tapestry" },
+      { "text": "Tortuous" },
+      { "text": "Insouciance" }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+
+    }
+  ]
+}
